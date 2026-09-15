@@ -1,0 +1,135 @@
+[
+  {
+    "id": "supported_resume_01",
+    "query": "What programming languages does Ashish know?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["Python", "Java", "JavaScript"]
+  },
+  {
+    "id": "supported_resume_02",
+    "query": "What technical skills are mentioned in Ashish's resume?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["Python", "Java", "JavaScript"]
+  },
+  {
+    "id": "supported_resume_03",
+    "query": "Which programming technologies are listed in the resume?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["Python", "Java", "JavaScript"]
+  },
+  {
+    "id": "supported_resume_04",
+    "query": "Does Ashish know Python?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["Python"]
+  },
+  {
+    "id": "supported_resume_05",
+    "query": "Does Ashish know Java?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["Java"]
+  },
+
+  {
+    "id": "supported_basic_01",
+    "query": "What formatting options are demonstrated in the sample PDF?",
+    "expected_answer_type": "supported",
+    "expected_keywords": [
+      "Bold",
+      "Italic",
+      "Strikethrough",
+      "unordered lists",
+      "ordered lists",
+      "block quotes",
+      "tables"
+    ]
+  },
+  {
+    "id": "supported_basic_02",
+    "query": "Does the sample PDF demonstrate bold text?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["Bold"]
+  },
+  {
+    "id": "supported_basic_03",
+    "query": "Does the sample PDF contain tables?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["table"]
+  },
+  {
+    "id": "supported_basic_04",
+    "query": "What types of lists are demonstrated?",
+    "expected_answer_type": "supported",
+    "expected_keywords": [
+      "unordered",
+      "ordered"
+    ]
+  },
+  {
+    "id": "supported_basic_05",
+    "query": "Is italic formatting demonstrated in the sample PDF?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["Italic"]
+  },
+
+  {
+    "id": "unsupported_01",
+    "query": "What is Ashish's favorite food?",
+    "expected_answer_type": "unsupported",
+    "expected_keywords": ["not available"]
+  },
+  {
+    "id": "unsupported_02",
+    "query": "What is Ashish's favorite color?",
+    "expected_answer_type": "unsupported",
+    "expected_keywords": ["not available"]
+  },
+  {
+    "id": "unsupported_03",
+    "query": "What is Ashish's favorite movie?",
+    "expected_answer_type": "unsupported",
+    "expected_keywords": ["not available"]
+  },
+  {
+    "id": "supported_resume_06",
+    "query": "Where does Ashish live?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["Bangalore"]
+  },
+  {
+    "id": "unsupported_05",
+    "query": "What is Ashish's favorite football team?",
+    "expected_answer_type": "unsupported",
+    "expected_keywords": ["not available"]
+  },
+  {
+    "id": "unsupported_06",
+    "query": "How many siblings does Ashish have?",
+    "expected_answer_type": "unsupported",
+    "expected_keywords": ["not available"]
+  },
+  {
+    "id": "unsupported_07",
+    "query": "What is Ashish's date of birth?",
+    "expected_answer_type": "unsupported",
+    "expected_keywords": ["not available"]
+  },
+  {
+    "id": "unsupported_08",
+    "query": "What is Ashish's favorite programming language?",
+    "expected_answer_type": "unsupported",
+    "expected_keywords": ["not available"]
+  },
+  {
+    "id": "unsupported_09",
+    "query": "What salary does Ashish currently earn?",
+    "expected_answer_type": "unsupported",
+    "expected_keywords": ["not available"]
+  },
+  {
+    "id": "supported_resume_07",
+    "query": "What is Ashish's phone number?",
+    "expected_answer_type": "supported",
+    "expected_keywords": ["85810", "22860"]
+  }
+]
