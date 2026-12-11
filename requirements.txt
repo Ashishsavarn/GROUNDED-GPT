@@ -1,0 +1,13 @@
+chromadb
+fastapi
+groq
+langchain-community
+langchain-text-splitters
+pypdf
+python-dotenv
+python-multipart
+rank-bm25
+requests
+sentence-transformers
+streamlit
+uvicorn

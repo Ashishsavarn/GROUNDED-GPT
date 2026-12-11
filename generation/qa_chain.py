@@ -79,6 +79,7 @@ def build_citations(results):
                 "id": len(citations) + 1,
                 "source": source,
                 "page": page,
+                "excerpt": (result.get("document") or "").strip(),
             }
         )
 

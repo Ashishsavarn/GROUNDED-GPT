@@ -3,11 +3,12 @@ from pathlib import Path
 
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
 from retrieval.retriever import hybrid_search
 
-from ingest.embed_store import create_vector_store
+from ingest.embed_store import collection, create_vector_store
 
 from generation.qa_chain import (
     build_citations,
@@ -81,6 +82,26 @@ def root():
     return {
         "message": "GroundedGPT API is running"
     }
+
+
+@app.get("/workspace", include_in_schema=False)
+def workspace():
+    return FileResponse(
+        Path(__file__).resolve().parents[1] / "groundedgpt-frontend.html"
+    )
+
+
+@app.get("/documents")
+def list_documents():
+    """List PDFs represented in the persistent index."""
+    indexed = collection.get(include=["metadatas"])
+    filenames = set()
+    for metadata in indexed["metadatas"] or []:
+        metadata = metadata or {}
+        source = metadata.get("filename") or metadata.get("source")
+        if source:
+            filenames.add(str(source).replace("\\", "/").rsplit("/", 1)[-1])
+    return [{"filename": name} for name in sorted(filenames, key=str.casefold)]
 
 
 # =========================================================
